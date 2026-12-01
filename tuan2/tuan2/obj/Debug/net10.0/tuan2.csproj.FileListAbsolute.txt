@@ -1,0 +1,16 @@
+C:\code\tuan2\tuan2\obj\Debug\net10.0\tuan2.GeneratedMSBuildEditorConfig.editorconfig
+C:\code\tuan2\tuan2\obj\Debug\net10.0\tuan2.AssemblyInfoInputs.cache
+C:\code\tuan2\tuan2\obj\Debug\net10.0\tuan2.AssemblyInfo.cs
+C:\code\tuan2\tuan2\obj\Debug\net10.0\tuan2.csproj.CoreCompileInputs.cache
+C:\code\tuan2\tuan2\bin\Debug\net10.0\tuan2.exe
+C:\code\tuan2\tuan2\bin\Debug\net10.0\tuan2.deps.json
+C:\code\tuan2\tuan2\bin\Debug\net10.0\tuan2.runtimeconfig.json
+C:\code\tuan2\tuan2\bin\Debug\net10.0\tuan2.runtimeconfig.dev.json
+C:\code\tuan2\tuan2\bin\Debug\net10.0\tuan2.dll
+C:\code\tuan2\tuan2\bin\Debug\net10.0\tuan2.pdb
+C:\code\tuan2\tuan2\obj\Debug\net10.0\tuan2.dll
+C:\code\tuan2\tuan2\obj\Debug\net10.0\refint\tuan2.dll
+C:\code\tuan2\tuan2\obj\Debug\net10.0\tuan2.pdb
+C:\code\tuan2\tuan2\obj\Debug\net10.0\tuan2.genruntimeconfig.cache
+C:\code\tuan2\tuan2\obj\Debug\net10.0\ref\tuan2.dll
+C:\code\tuan2\tuan2\obj\Debug\net10.0\tuan2.csproj.Up2Date
